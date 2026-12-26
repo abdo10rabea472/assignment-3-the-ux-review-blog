@@ -1,0 +1,770 @@
+/* Responsive Header, Hero, Articles, Community & Footer */
+
+/* Desktop (1200px - 1400px) */
+@media (min-width: 1200px) and (max-width: 1400px) {
+  .ux-container {
+    width: 94%;
+  }
+
+  .ux-box-masthead {
+    padding: 10px 14px;
+    border-width: 2px;
+  }
+
+  .ux-brandmark {
+    font-size: 30px;
+  }
+
+  .ux-menu {
+    gap: 10px;
+  }
+
+  .ux-menu li a {
+    font-size: 14px;
+  }
+
+  .ux-symbol-menu {
+    width: 15px;
+    margin-left: 4px;
+  }
+
+  .ux-menu-toggle {
+    display: none;
+  }
+
+  .ux-spotlight-section {
+    padding-top: 130px;
+  }
+
+  .ux-spotlight-copy,
+  .ux-spotlight-photo {
+    width: 50%;
+  }
+
+  .ux-popular-tag {
+    padding: 9px 10px;
+  }
+
+  .ux-popular-tag span {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .ux-spotlight-headline {
+    font-size: 56px;
+  }
+
+  .ux-spotlight-summary {
+    padding: 16px;
+    width: 100%;
+    font-size: 24px;
+    font-weight: 500;
+  }
+
+  .ux-action-main,
+  .ux-action-alternate {
+    padding: 15px 14px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .ux-action-main img,
+  .ux-action-alternate img {
+    width: 20px;
+  }
+
+  .ux-featured-tag {
+    top: -14px;
+    right: -10px;
+    padding: 10px 12px;
+  }
+
+  .ux-featured-tag span {
+    font-size: 14px;
+  }
+
+  .ux-stories-aside {
+    width: 310px;
+  }
+
+  .ux-writers-panel-parent,
+  .authors-card-paernt {
+    gap: 24px;
+  }
+
+  .ux-writer-panel {
+    flex: 0 1 calc((100% - 48px) / 3);
+  }
+
+  /* ================== Community Section ================== */
+  .ux-network-layout {
+    gap: 44px;
+  }
+
+  .ux-network-subtitle {
+    font-size: 32px;
+  }
+
+  /* ================== Footer Section ================== */
+  .ux-sitefoot {
+    padding: 72px 0;
+  }
+
+  .ux-sitefoot-main {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 36px;
+  }
+
+  .ux-sitefoot-brand {
+    flex: 1 1 38%;
+  }
+
+  .ux-sitefoot-topics {
+    flex: 0 1 18%;
+  }
+
+  .ux-sitefoot-newsletter {
+    flex: 1 1 36%;
+  }
+}
+
+/* Laptop & Small Screens (992px - 1200px) */
+@media (min-width: 992px) and (max-width: 1200px) {
+  .ux-container {
+    width: 90%;
+  }
+
+  .ux-box-masthead {
+    padding: 10px 14px;
+    border-width: 2px;
+  }
+
+  .ux-brandmark {
+    font-size: 30px;
+  }
+
+  .ux-menu {
+    display: none;
+    gap: 10px;
+  }
+
+  .ux-menu.active {
+    display: flex;
+  }
+
+  .ux-menu li a {
+    font-size: 12px;
+  }
+
+  .ux-symbol-menu {
+    width: 12px;
+    margin-left: 4px;
+  }
+
+  .ux-action-masthead {
+    display: none;
+  }
+
+  .ux-menu-toggle {
+    display: flex;
+  }
+
+  .ux-spotlight-section {
+    padding-top: 130px;
+  }
+
+  .ux-spotlight-content {
+    gap: 36px;
+  }
+
+  .ux-spotlight-copy,
+  .ux-spotlight-photo {
+    width: 50%;
+  }
+
+  .ux-popular-tag {
+    padding: 9px 10px;
+  }
+
+  .ux-popular-tag span {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .ux-spotlight-headline {
+    font-size: 56px;
+  }
+
+  .ux-spotlight-summary {
+    padding: 16px;
+    width: 100%;
+    font-size: 22px;
+    font-weight: 500;
+  }
+
+  .ux-action-main,
+  .ux-action-alternate {
+    padding: 15px 12px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .ux-action-main img,
+  .ux-action-alternate img {
+    width: 20px;
+  }
+
+  .ux-featured-tag {
+    top: -14px;
+    right: -10px;
+    padding: 10px 12px;
+  }
+
+  .ux-featured-tag span {
+    font-size: 14px;
+  }
+
+  .ux-stories-masthead h2,
+  .ux-stories-masthead h3 {
+    font-size: 35px;
+    font-weight: 900;
+  }
+
+  .ux-stories-aside {
+    width: 290px;
+  }
+
+  .ux-writers-panel-parent,
+  .authors-card-paernt {
+    gap: 20px;
+  }
+
+  .ux-writer-panel {
+    flex: 0 1 calc((100% - 40px) / 3);
+    min-width: 240px;
+  }
+
+  /* ================== Community Section ================== */
+  .ux-network-layout {
+    gap: 36px;
+  }
+
+  .ux-network-subtitle {
+    font-size: 30px;
+  }
+
+  .ux-network-reviews {
+    padding: 28px;
+  }
+
+  /* ================== Footer Section ================== */
+  .ux-sitefoot {
+    padding: 64px 0;
+  }
+
+  .ux-sitefoot-main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .ux-sitefoot-brand {
+    flex: 1 1 100%;
+  }
+
+  .ux-sitefoot-topics {
+    flex: 0 1 240px;
+  }
+
+  .ux-sitefoot-newsletter {
+    flex: 1 1 360px;
+  }
+}
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px) {
+  .ux-container {
+    width: 90%;
+  }
+
+  .ux-box-masthead {
+    padding: 10px 14px;
+    border-width: 2px;
+  }
+
+  .ux-brandmark {
+    font-size: 24px;
+  }
+
+  .ux-menu {
+    display: none;
+    gap: 10px;
+  }
+
+  .ux-menu.active {
+    display: flex;
+  }
+
+  .ux-menu li a {
+    font-size: 12px;
+  }
+
+  .ux-symbol-menu {
+    width: 12px;
+    margin-left: 4px;
+  }
+
+  .ux-action-masthead {
+    display: none;
+  }
+
+  .ux-menu-toggle {
+    display: flex;
+  }
+
+  .ux-spotlight-section {
+    padding-top: 130px;
+  }
+
+  .ux-spotlight-content {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .ux-spotlight-copy,
+  .ux-spotlight-photo {
+    width: 100%;
+  }
+
+  .ux-spotlight-photo {
+    height: 360px;
+    transform: rotate(0.5deg);
+  }
+
+  .ux-spotlight-photo:hover {
+    transform: translate(-3px, -3px) rotate(1deg);
+  }
+
+  .ux-popular-tag {
+    padding: 9px 10px;
+  }
+
+  .ux-popular-tag span {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .ux-spotlight-headline {
+    font-size: 65px;
+  }
+
+  .ux-spotlight-summary {
+    padding: 16px;
+    width: 100%;
+    font-size: 24px;
+    font-weight: 500;
+  }
+
+  .ux-action-main,
+  .ux-action-alternate {
+    padding: 16px 18px;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .ux-action-main img,
+  .ux-action-alternate img {
+    width: 20px;
+  }
+
+  .ux-featured-tag {
+    top: -14px;
+    right: -8px;
+    padding: 10px 12px;
+  }
+
+  .ux-featured-tag span {
+    font-size: 15px;
+  }
+
+  .ux-stories-layout {
+    flex-direction: column;
+  }
+
+  .ux-stories-content,
+  .ux-stories-aside {
+    width: 100%;
+  }
+
+  .ux-stories-aside {
+    position: static;
+  }
+
+  .ux-writers-panel-parent,
+  .authors-card-paernt {
+    gap: 24px;
+  }
+
+  .ux-writer-panel {
+    flex: 0 1 calc((100% - 24px) / 2);
+    min-width: 260px;
+  }
+
+  /* ================== Community Section ================== */
+  .ux-network-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .ux-network-info,
+  .ux-network-reviews {
+    width: 100%;
+  }
+
+  .ux-network-masthead h2,
+  .ux-network-masthead h3 {
+    font-size: 40px;
+  }
+
+  /* ================== Footer Section ================== */
+  .ux-sitefoot {
+    padding: 60px 0;
+  }
+
+  .ux-sitefoot-main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .ux-sitefoot-brand,
+  .ux-sitefoot-topics,
+  .ux-sitefoot-newsletter {
+    flex: 1 1 100%;
+  }
+
+  .ux-sitefoot-bottom-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+/* Small Mobile / Large Phone (480px - 992px) */
+@media (min-width: 480px) and (max-width: 992px) {
+  .ux-container {
+    width: 90%;
+  }
+
+  .ux-box-masthead {
+    padding: 10px 14px;
+    border-width: 2px;
+  }
+
+  .ux-brandmark {
+    font-size: 19px;
+  }
+
+  .ux-menu {
+    display: none;
+    gap: 10px;
+  }
+
+  .ux-menu.active {
+    display: flex;
+  }
+
+  .ux-menu li a {
+    font-size: 11px;
+  }
+
+  .ux-symbol-menu {
+    width: 10px;
+    margin-left: 4px;
+  }
+
+  .ux-action-masthead {
+    display: none;
+  }
+
+  .ux-menu-toggle {
+    display: flex;
+  }
+
+  .ux-spotlight-section {
+    padding-top: 130px;
+  }
+
+  .ux-spotlight-content,
+  .ux-spotlight-copy,
+  .ux-spotlight-photo {
+    width: 100%;
+  }
+
+  .ux-spotlight-photo {
+    height: 300px;
+    transform: rotate(0.5deg);
+  }
+
+  .ux-popular-tag {
+    padding: 7px 8px;
+  }
+
+  .ux-popular-tag span {
+    font-size: 10px;
+    font-weight: 600;
+  }
+
+  .ux-spotlight-headline {
+    font-size: 45px;
+  }
+
+  .ux-spotlight-summary {
+    padding: 16px;
+    width: 100%;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  .ux-action-main,
+  .ux-action-alternate {
+    padding: 11px 14px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .ux-action-main img,
+  .ux-action-alternate img {
+    width: 20px;
+  }
+
+  .ux-featured-tag {
+    top: -12px;
+    right: -6px;
+    padding: 7px 9px;
+  }
+
+  .ux-featured-tag span {
+    font-size: 10px;
+    font-weight: 800;
+  }
+
+  .ux-stories-masthead {
+    flex-wrap: wrap;
+  }
+
+  .ux-stories-masthead h2,
+  .ux-stories-masthead h3 {
+    font-size: 28px;
+  }
+
+  .ux-story-inner {
+    flex-direction: column;
+  }
+
+  .ux-story-photo,
+  .ux-story-photo img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .ux-story-tag {
+    top: -10px;
+    right: -8px;
+  }
+
+  .ux-story-panel {
+    padding: 20px;
+  }
+
+  .ux-story-meta {
+    justify-content: space-between;
+  }
+
+  .ux-aside-box {
+    padding: 20px;
+  }
+
+  .ux-aside-headline {
+    font-size: 26px;
+  }
+
+  .ux-writers-panel-parent,
+  .authors-card-paernt {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ux-writer-panel {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  /* ================== Community Section ================== */
+  .ux-network-masthead h2,
+  .ux-network-masthead h3 {
+    font-size: 32px;
+  }
+
+  .ux-network-subtitle {
+    font-size: 26px;
+  }
+
+  .ux-network-reviews {
+    padding: 22px;
+  }
+
+  .ux-network-cta-action {
+    width: 100%;
+    justify-content: center;
+    padding: 16px 24px;
+    font-size: 17px;
+  }
+
+  /* ================== Footer Section ================== */
+  .ux-sitefoot {
+    padding: 56px 0;
+  }
+
+  .ux-sitefoot-headline {
+    font-size: 24px;
+  }
+
+  .ux-sitefoot-heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .ux-sitefoot-summary,
+  .ux-sitefoot-newsletter-copy,
+  .ux-sitefoot-copyright {
+    font-size: 16px;
+  }
+
+  .ux-sitefoot-legal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 16px 24px;
+  }
+}
+
+/* Extra Small Mobile (max-width: 479px) */
+@media (max-width: 479px) {
+  .ux-brandmark {
+    font-size: 18px;
+  }
+
+  .ux-spotlight-headline {
+    font-size: 38px;
+  }
+
+  .ux-spotlight-summary {
+    font-size: 17px;
+  }
+
+  .ux-spotlight-photo {
+    height: 240px;
+  }
+
+  .ux-stories-masthead h2,
+  .ux-stories-masthead h3,
+  .ux-writers-masthead h2,
+  .ux-writers-masthead h3 {
+    font-size: 26px;
+  }
+
+  .ux-story-panel,
+  .ux-aside-box,
+  .ux-writer-panel {
+    padding: 18px;
+  }
+
+  .ux-writers-panel-parent,
+  .authors-card-paernt {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .ux-writer-panel {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  /* ================== Community Section ================== */
+  .ux-network-masthead h2,
+  .ux-network-masthead h3 {
+    font-size: 26px;
+  }
+
+  .ux-network-subtitle {
+    font-size: 22px;
+  }
+
+  .ux-network-summary,
+  .ux-perk-copy,
+  .ux-review-quote {
+    font-size: 16px;
+  }
+
+  .ux-network-reviews {
+    padding: 18px;
+  }
+
+  .ux-network-cta-wrap {
+    display: block;
+  }
+
+  .ux-network-cta-action {
+    width: 100%;
+    justify-content: center;
+    padding: 15px 18px;
+    font-size: 16px;
+  }
+
+  .ux-story-inner {
+    display: block;
+  }
+  /* ================== Footer Section ================== */
+  .ux-sitefoot {
+    padding: 48px 0;
+  }
+
+  .ux-sitefoot-container {
+    padding: 0 16px;
+  }
+
+  .ux-sitefoot-brandmark-box {
+    width: 52px;
+    height: 52px;
+  }
+
+  .ux-sitefoot-headline {
+    font-size: 22px;
+  }
+
+  .ux-sitefoot-heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .ux-sitefoot-summary,
+  .ux-sitefoot-newsletter-copy,
+  .ux-sitefoot-links a,
+  .ux-sitefoot-input,
+  .ux-sitefoot-button,
+  .ux-sitefoot-copyright {
+    font-size: 15px;
+  }
+
+  .ux-sitefoot-legal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
